@@ -11,6 +11,8 @@ API that extracts important details from text, stores them as vector embeddings,
 ```bash
 git clone https://github.com/diskflip/memory-api.git
 cd memory-api
+python -m venv venv
+source venv/bin/activate
 pip install requests
 python demo.py
 ```
